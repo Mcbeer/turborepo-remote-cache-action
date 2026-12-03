@@ -1,4 +1,4 @@
-# turborepo-remote-cache-server
+# turborepo-remote-cache-action
 
 A small Turborepo remote cache server (API v8) backed by S3. It runs as a step in a
 GitHub Actions job and exports `TURBO_API`, `TURBO_TOKEN` and `TURBO_TEAM` for later steps.
@@ -16,7 +16,7 @@ steps:
     with:
       role-to-assume: arn:aws:iam::123456789012:role/turbo-cache
       aws-region: eu-west-1
-  - uses: <owner>/turborepo-remote-cache-server@v1.0.0
+  - uses: Mcbeer/turborepo-remote-cache-action@v1
     with:
       bucket: my-turbo-cache
       prefix: my-repo        # optional
