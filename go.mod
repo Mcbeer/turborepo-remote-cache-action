@@ -1,4 +1,4 @@
-module github.com/dkNiHoNi/turborepo-remote-cache-server
+module github.com/Mcbeer/turborepo-remote-cache-action
 
 go 1.27.4
 
