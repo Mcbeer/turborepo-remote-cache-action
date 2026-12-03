@@ -1,0 +1,25 @@
+name: Turborepo remote cache (S3)
+description: Start a local Turborepo remote cache server backed by S3 and export TURBO_API, TURBO_TOKEN, TURBO_TEAM.
+inputs:
+  bucket:
+    description: S3 bucket for cache artifacts.
+    required: true
+  prefix:
+    description: Optional S3 key prefix.
+    required: false
+    default: ""
+  team:
+    description: Turborepo team name (exported as TURBO_TEAM).
+    required: false
+    default: ${{ github.repository_owner }}
+  port:
+    description: Local port for the cache server.
+    required: false
+    default: "41230"
+  token:
+    description: Bearer token for the server. A random token is generated when empty.
+    required: false
+    default: ""
+runs:
+  using: node24
+  main: index.js
